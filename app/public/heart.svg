@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb3cc"/>
+      <stop offset="0.55" stop-color="#d988a0"/>
+      <stop offset="1" stop-color="#cf9d78"/>
+    </linearGradient>
+    <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.2" flood-color="#ff9ec4" flood-opacity="0.95"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="2.4" flood-color="#d988a0" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <g filter="url(#neon)" transform="translate(16 16)">
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="scale"
+        values="1;1.12;1"
+        dur="1.8s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.5;1"
+        keySplines="0.45 0 0.55 1;0.45 0 0.55 1"
+      />
+      <path
+        fill="url(#g)"
+        transform="translate(-16 -16)"
+        d="M16 28.5S3.5 20.4 3.5 11.9C3.5 8 6.6 5 10.4 5c2.4 0 4.5 1.2 5.6 3.1C17.1 6.2 19.2 5 21.6 5 25.4 5 28.5 8 28.5 11.9 28.5 20.4 16 28.5 16 28.5z"
+      />
+    </g>
+  </g>
+</svg>

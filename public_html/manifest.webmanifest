@@ -1,0 +1,17 @@
+{
+  "name": "private",
+  "short_name": "private",
+  "description": "توثيق ذكرياتنا بالتفاصيل الدقيقة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf1f3",
+  "theme_color": "#e8a0b4",
+  "icons": [
+    {
+      "src": "/heart.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
